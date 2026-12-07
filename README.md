@@ -1,11 +1,21 @@
-# APEXRECON
-APEXRECON is a modular Python-based cybersecurity reconnaissance toolkit designed for authorized security assessments. It combines OSINT, DNS enumeration, subdomain discovery, port scanning, vulnerability checks, web security analysis, and network intelligence into a single command-line tool with detailed reporting capabilities.
-
 <p align="center">
   <img src="banner.svg" alt="APEXRECON — External Attack Surface Intelligence" width="860">
 </p>
 
-<p align="center"><strong>Map the edge. Understand the exposure.</strong><br>Modular external-asset reconnaissance for authorized security work.</p>
+<p align="center">
+  <strong>Map the edge. Understand the exposure.</strong><br>
+  Modular external-asset reconnaissance for authorized security work.
+</p>
+
+<p align="center"><code>Python 3.9+</code> · <code>MIT</code></p>
+
+---
+
+## Overview
+
+**APEXRECON** is a command-line toolkit for gathering and organizing information about an external web footprint. It combines passive lookups with explicitly selected network checks and presents findings in the terminal.
+
+Use it only on assets you own or are expressly authorized to assess. Some modules make direct network connections, send HTTP requests, enumerate paths, or probe TCP ports. Choose modules and scan scope with care.
 
 ## Capabilities
 
